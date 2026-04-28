@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-community
+langchain-core
+sentence-transformers
+faiss-cpu
+pypdf
+fastapi
+uvicorn
